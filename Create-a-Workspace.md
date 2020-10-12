@@ -31,6 +31,10 @@ In the `test1_ws/src` directory, run the following command
 > `git clone https://github.com/ros/ros_tutorials.git -b foxy-devel`
 
 # Build the workspace with colcon
-Go to the root of your workspace (`test_ws\`), build your packages
-> `colcon build`
+Open new **Visual Studio Developer Command Prompt**,then go to the root of your workspace (`\test1_ws\`), 
+call ros2 environment by
 
+> `call C:\dev\ros2_foxy\local_setup.bat`
+
+then build the workspace on the directory `\test1_sw\`
+> `colcon build --merge-install`
