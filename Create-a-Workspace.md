@@ -38,3 +38,13 @@ call ros2 environment by
 
 then build the workspace on the directory `\test1_sw\`
 > `colcon build --merge-install`
+
+
+***
+
+# Create Package
+First, open a new command prompt, then source ROS 2 environment.
+> `call C:\dev\ros2_foxy\setup.bat`
+
+Then create a package name **my_first_package** with a simple node name **my_first_node**.
+> `ros2 pkg create --build-type ament_python --node-name my_first_node my_first_package
